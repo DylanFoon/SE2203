@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lab2.exercise3.SliderController">
+   <children>
+      <Label layoutX="138.0" layoutY="88.0" prefHeight="18.0" prefWidth="66.0" text="Fahrenheit: " textAlignment="RIGHT" />
+      <Label contentDisplay="RIGHT" layoutX="138.0" layoutY="138.0" prefHeight="18.0" prefWidth="66.0" text="Celsius: " textAlignment="RIGHT" />
+      <Label fx:id="fahrenheitLabel" alignment="CENTER" layoutX="242.0" layoutY="87.0" prefHeight="18.0" prefWidth="115.0" style="-fx-border-color: black;" textAlignment="CENTER" />
+      <Label fx:id="celsiusLabel" alignment="CENTER" layoutX="242.0" layoutY="137.0" prefHeight="18.0" prefWidth="115.0" style="-fx-border-color: black;" textAlignment="CENTER" />
+      <Slider fx:id="tempSlider" layoutX="50.0" layoutY="236.0" onDragDetected="#handleSliderChange" onInputMethodTextChanged="#handleSliderChange" onMouseClicked="#handleSliderChange" onMouseDragged="#handleSliderChange" prefHeight="50.0" prefWidth="500.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lab1.exercise3.BeautifulFlowersController">
+   <children>
+      <RadioButton fx:id="cherryBlossomRadioButton" layoutX="15.0" layoutY="270.0" mnemonicParsing="false" onAction="#cherryBlossomRadioButtonListener" text="Cherry Blossom">
+         <toggleGroup>
+            <ToggleGroup fx:id="flowersToggleGroup" />
+         </toggleGroup></RadioButton>
+      <RadioButton fx:id="bleedingHeartRadioButton" layoutX="15.0" layoutY="235.0" mnemonicParsing="false" onAction="#bleedingHeartRadioButtonListener" text="Bleeding Heart" toggleGroup="$flowersToggleGroup" />
+      <RadioButton fx:id="cannaRadioButton" layoutX="15.0" layoutY="200.0" mnemonicParsing="false" onAction="#cannaRadioButtonListener" text="Canna" toggleGroup="$flowersToggleGroup" />
+      <RadioButton fx:id="callaLilyRadioButton" layoutX="15.0" layoutY="165.0" mnemonicParsing="false" onAction="#callaLilyRadioButtonListener" text="Calla Lily" toggleGroup="$flowersToggleGroup" />
+      <RadioButton fx:id="roseRadioButton" layoutX="15.0" layoutY="130.0" mnemonicParsing="false" onAction="#roseRadioButtonListener" selected="true" text="Rose" toggleGroup="$flowersToggleGroup" />
+      <TitledPane animated="false" layoutX="15.0" layoutY="31.0" prefHeight="69.0" prefWidth="145.0" text="About Me">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <Label layoutX="23.0" layoutY="5.0" text="Name: Dylan Foon" />
+                  <Label layoutX="15.0" layoutY="20.0" text="Email: dfoon@uwo.ca" />
+               </children>
+            </AnchorPane>
+        </content>
+      </TitledPane>
+      <ImageView fx:id="flowersImageView" fitHeight="300.0" fitWidth="300.0" layoutX="175.0" layoutY="59.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Rose.gif" />
+         </image>
+      </ImageView>
+      <Label fx:id="flowersNote" alignment="TOP_CENTER" layoutX="496.0" layoutY="59.0" prefHeight="300.0" prefWidth="140.0" text="This beautiful flower and symbol of love belongs the genus Rosa. The family name of thisflower is Rosaceae and it contains different other species in almost all parts of the world. Theflower of rose vary in size from each other depending upon the species to which they belong. Alarge number of species of this flower are found in different parts of Asia." wrapText="true" />
+   </children>
+</AnchorPane>

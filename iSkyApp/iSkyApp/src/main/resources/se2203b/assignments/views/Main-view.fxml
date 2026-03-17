@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="se2203b.assignments.controller.MainController"
+            style="-fx-background-color: white;"
+            prefWidth="960" prefHeight="600">
+
+    <top>
+        <MenuBar fx:id="menuBar" style="-fx-background-color: #f0f0f0;">
+            <Menu text="File">
+                <MenuItem text="Logout" onAction="#handleLogout"/>
+                <MenuItem text="Exit" onAction="#handleExit"/>
+            </Menu>
+            <Menu fx:id="businessManagerMenu" text="Business Manager">
+                <MenuItem text="Action1"/>
+                <MenuItem text="Request Adding User Account"/>
+                <MenuItem text="Request Removing User Account"/>
+            </Menu>
+            <Menu fx:id="networkAdminMenu" text="Network Admin">
+                <MenuItem text="Action1"/>
+                <MenuItem text="Request Adding User Account"/>
+                <MenuItem text="Request Removing User Account"/>
+            </Menu>
+            <Menu fx:id="lobMenu" text="Manage Reservation">
+                <MenuItem text="Action1"/>
+                <MenuItem text="Query Flight Status"/>
+                <MenuItem text="Query Ticket Status"/>
+                <MenuItem text="Confirm Passenger Ticket"/>
+            </Menu>
+            <Menu text="About">
+                <MenuItem text="About Us" onAction="#handleAboutUs"/>
+            </Menu>
+            <Menu fx:id="userMenu" text="">
+                <MenuItem text="Change Password" onAction="#handleChangePassword"/>
+                <MenuItem text="Logout" onAction="#handleLogout"/>
+            </Menu>
+        </MenuBar>
+    </top>
+
+    <center>
+        <StackPane>
+            <!-- Watermark logo -->
+            <ImageView fitWidth="400" preserveRatio="true" opacity="0.15">
+                <image><Image url="@../images/WesternLogo.png"/></image>
+            </ImageView>
+
+            <VBox spacing="10">
+                <padding><Insets top="30" left="20"/></padding>
+                <Label fx:id="welcomeLabel"
+                       style="-fx-font-size: 20px; -fx-font-weight: bold;" text=""/>
+                <Label fx:id="roleLabel"
+                       style="-fx-font-size: 13px; -fx-text-fill: #444;" text=""/>
+                <Separator/>
+                <Label text="Select an option from the menu."
+                       style="-fx-text-fill: #666;"/>
+            </VBox>
+        </StackPane>
+    </center>
+
+</BorderPane>
